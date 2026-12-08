@@ -159,7 +159,7 @@ class ServerInfoMessage {
                     if (p.get('name') !== undefined) playerLine += p.get('name') || 'n/a';
                     if (p.get('score') !== undefined) playerLine += ' (' + (p.get('score') || 0) + ')';
                     else if (p.get('frags') !== undefined) playerLine += ' (' + (p.get('frags') || 0) + ')';
-                    pnArr.push(playerLine);
+                    pnArr.push(playerLine.replace(/`/g, "'"));
                 }
 
                 if (pnArr.length > 0) {
@@ -179,9 +179,15 @@ class ServerInfoMessage {
 
     escapeMarkdown(str: string): string {
         const patterns = [
+            /\\/g,
             /_/g,
             /~/g,
             /`/g,
+            /\*/g,
+            /\[/g,
+            /\]/g,
+            /\(/g,
+            /\)/g,
             /</g,
             />/g
         ];
