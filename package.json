@@ -1,6 +1,6 @@
 {
   "name": "game-server-watcher",
-  "version": "3.1.26",
+  "version": "3.1.27",
   "description": "A simple discord/telegram/slack bot that can be hosted on a free service to monitor your game servers and players in style. 😎",
   "exports": "./dist/server.js",
   "type": "module",
@@ -37,7 +37,7 @@
   "devDependencies": {
     "@types/gamedig": "^5.0.0",
     "@types/node": "^16.18.73",
-    "eslint": "^8.56.0",
+    "eslint": "^9.39.5",
     "nodemon": "^3.0.3",
     "typescript": "^5.3.3"
   },
